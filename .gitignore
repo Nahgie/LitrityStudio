@@ -1,0 +1,48 @@
+# Cargo outputs and user projects
+**/target/
+**/build/
+**/.litrity/
+**/studio-core/
+**/litrity-studio-core.json
+/out/
+
+# Per-installation compiler copies, local settings and debugger session keys
+**/.native/
+**/.compiler-images/
+**/.compiler-cache/
+**/debug-sessions/
+**/litrity-studio.settings.json
+**/native-tools.json
+/Compiler/
+/Core/
+/LitrityStudio
+/litrityc
+/litrity
+/litrity-debug
+
+# Native and VM build artifacts
+*.pdb
+*.ilk
+*.obj
+*.o
+*.a
+*.lib
+*.exe
+*.dll
+*.dylib
+*.dSYM/
+*.so
+*.so.*
+*.litb
+
+# Machine-local caches, credentials and temporary files
+/.cargo/credentials
+/.cargo/credentials.toml
+*.log
+*.next
+*.tmp
+**/__pycache__/
+.DS_Store
+Thumbs.db
+/.vs/
+/.idea/
